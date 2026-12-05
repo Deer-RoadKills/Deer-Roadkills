@@ -19,7 +19,7 @@
 - <details>
   <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, and dyslexia. I have veryvery very short temperment, and i get very aggresive.
 
-[shauna shipmans wife](https://yellowjackets.fandom.com/wiki/Shauna_Sadecki)
+[shauna shipmans lawyer](https://yellowjackets.fandom.com/wiki/Shauna_Sadecki)
 
 </div>
 
