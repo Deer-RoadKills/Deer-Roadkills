@@ -10,14 +10,14 @@
  ![](https://img.shields.io/static/v1?label=ANTLERQUEEN&message=3&color=red)
  - Misty / Lottie .
 - they / them ,, chapstick lesbian
-- cool fact; i look almost exactly like misty quigley!!
-- usually offtab ,, butcherqueen int freely
+- cool fact; i look almost exactly like misty quigley
+- usually offtab ,, ships int freely (dni illegal ships)
 - <details>
-  <summary>info</summary>-  All socials milliesaxe. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as antlerqueen , shauna shipman , or nat. irl natalie scatorccio + misty quigley.  lottienat / butcherqueen truther . Often alone, but u can find me with friends sometimes. I am a PETRE. 
+  <summary>info</summary>-  All socials milliesaxe. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley and lottie matthews.  butcherqueen truther . Often alone, but u can find me with friends sometimes. Atheist 
 - <details>
-  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti whatever ship trope yj ships are (exp; Butcherqueen, lottienat), anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. nty. ifu u dont respect my boundaries, shauna shipman haters dni  .
+  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti whatever ship trope yj ships are (exp; Butcherqueen, lottienat), anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. nty. ifu u dont respect my boundaries, shauna shipman haters dni .
 - <details>
-  <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, and dyslexia. I have veryvery very short temperment, and i get very aggresive.
+  <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, and dyslexia. I have veryvery very short temperment, and i get very aggresive. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities ok... I am a huge pervert freak 
 
 [shauna shipmans lawyer](https://yellowjackets.fandom.com/wiki/Shauna_Sadecki)
 
