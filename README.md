@@ -15,7 +15,7 @@
 - <details>
   <summary>info</summary>-  All socials milliesaxe. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley and lottie matthews.  butcherqueen truther . Often alone, but u can find me with friends sometimes. Atheist. Im not as online or active because my psychologist thinks im crazy and i need to go to a treatment center #die. I try to be active everyday doe wink wink
 - <details>
-  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti whatever ship trope yj ships are (exp; Butcherqueen, lottienat), anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. nty. ifu u dont respect my boundaries, shauna shipman haters dni .
+  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti whatever ship trope yj ships are (exp; Butcherqueen, lottienat), anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. nty. ifu u dont respect my boundaries, shauna shipman haters dni . 08:44 PM[:/] whispers: I agree with your psychologist please go to a facility and get help you are mentally unstable. ok~
 - <details>
   <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, and dyslexia. I have veryvery very short temperment, and i get very aggresive. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities ok... I am a huge pervert freak 
 
