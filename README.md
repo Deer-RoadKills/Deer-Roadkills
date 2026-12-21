@@ -11,6 +11,8 @@
  - Misty / Lottie .
 - they / them ,, chapstick lesbian
 - cool fact; i look almost exactly like misty quigley
+- id survive in the wilderness cus id drink shaunas breastmilk #HELLOYELLOWJACKETSFANS
+- Shaunas D1 breastmilk drinker~~ ok sorry.
 - usually offtab ,, ships int freely (dni illegal ships)
 - <details>
   <summary>info</summary>-  All socials milliesaxe. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley and lottie matthews.  butcherqueen truther . Often alone, but u can find me with friends sometimes. Atheist. i love my friendgroup wink wink hi my sexy sexy beasts
