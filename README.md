@@ -15,11 +15,11 @@
 - Shaunas D1 breastmilk drinker~~ ok sorry.
 - usually offtab ,, ships int freely (dni illegal ships)
 - <details>
-  <summary>info</summary>-  All socials milliesaxe. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley and lottie matthews.  butcherqueen truther . Often alone, but u can find me with friends sometimes. Atheist. i love my friendgroup wink wink hi my sexy sexy beasts
+  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley.  butcherqueen truther . Often alone, but u can find me with friends sometimes. Atheist. i love my trio zesty besties my sillies
 - <details>
-  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti whatever ship trope yj ships are (exp; Butcherqueen, lottienat), anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. nty. ifu u dont respect my boundaries, shauna shipman haters dni . 08:44 PM[:/] whispers: I agree with your psychologist please go to a facility and get help you are mentally unstable. ok~
+  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti whatever ship trope yj ships are (exp; Butcherqueen, lottienat), anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries, shauna shipman haters dni . 08:44 PM[:/] whispers: I agree with your psychologist please go to a facility and get help you are mentally unstable. ok~
 - <details>
-  <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, and dyslexia. I have veryvery very short temperment, and i get very aggresive. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities ok... I am a huge pervert freak 
+  <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, and dyslexia. I have veryvery very short temperment, and i get very aggresive. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities ok... I am a huge pervert freak but i am gettingbetter with it oki
 
 [shauna shipmans lawyer](https://yellowjackets.fandom.com/wiki/Shauna_Sadecki)
 
