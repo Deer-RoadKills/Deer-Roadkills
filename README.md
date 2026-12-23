@@ -7,7 +7,7 @@
 
 <div align="center">
 
- [ponytowns shauna shipman.](https://github.com/pt-everypony)
+ [ponytowns shauna shipman.](https://github.com/pt-everypony) ,, [ponytowns mistynat pair with pounce^_^](https://github.com/pt-everypony)
 
  ![](https://img.shields.io/static/v1?label=ANTLERQUEEN&message=3&color=red)
  - Misty / hayden .
