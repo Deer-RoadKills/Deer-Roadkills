@@ -10,14 +10,14 @@
  [ponytowns shauna shipman.](https://github.com/pt-everypony) ,, [ponytowns mistynat pair with pounce^_^](https://github.com/pt-everypony)
 
  ![](https://img.shields.io/static/v1?label=ANTLERQUEEN&message=3&color=red)
- - Misty / hayden .
-- they / them ,, chapstick lesbian
+ - Misty 
+- they / them ,, chapstick lesbian - intersex
 - cool fact; i look almost exactly like misty quigley
 - id survive in the wilderness cus id drink shaunas breastmilk #HELLOYELLOWJACKETSFANS
 - Shaunas D1 breastmilk drinker~~ ok sorry.
 - usually offtab ,, ships int freely (dni illegal ships)
 - <details>
-  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley.  butcherqueen truther . Often alone, but u can find me with friends sometimes. Atheist. 
+  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley.  butcherqueen truther . Often alone, but you can mainly find me with pounce or davhie. Ok.. Atheist. 
 - <details>
   <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries, shauna shipman haters dni . 08:44 PM[:/] whispers: I agree with your psychologist please go to a facility and get help you are mentally unstable. ok~
 - <details>
