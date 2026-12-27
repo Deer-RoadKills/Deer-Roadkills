@@ -13,16 +13,16 @@
  - Misty 
 - they / them ,, chapstick lesbian - intersex
 - cool fact; i look almost exactly like misty quigley
-- I LOVE SHAUNA SHIPMAN
+- I LOVE SHAUNA SHIPMAN!! PROUD SOPHIE NELISSE AUTOGRAPH, SHAUNA SHIPMAN FUNKO, AND SHAUNA SHIPMAN CARDBOARD CUTOUT OWNER !!!!
 - id survive in the wilderness cus id drink shaunas breastmilk #HELLOYELLOWJACKETSFANS
 - Shaunas D1 breastmilk drinker~~ ok sorry.
 - usually offtab ,, ships int freely (dni illegal ships)
 - <details>
-  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley.  butcherqueen truther . Often alone, but you can mainly find me with pounce or davhie. Ok.. Atheist. 
+  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. Mexican. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment.  mainly find me as shauna shipman. irl misty quigley.  butcherqueen truther . Often alone, but you can mainly find me with pounce or davhie. Ok.. Atheist. HyperFixated on Yellowjackets / Shauna shipman, im extremely overprotective of both but mainly shauna
 - <details>
-  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries, shauna shipman haters dni . 08:44 PM[:/] whispers: I agree with your psychologist please go to a facility and get help you are mentally unstable. ok~
+  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries, shauna shipman haters dni . 08:44 PM[:/] whispers: I agree with your psychologist please go to a facility and get help you are mentally unstable. ok~. DNI MAGA
 - <details>
-  <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, and dyslexia. I have veryvery very short temperment, and i get very aggresive. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities ok... 
+  <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, dyslexia, + morebut im not gonna say. I have veryvery very short temperment, and i get very mean. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities. 
 
 [shauna shipmans wife](https://yellowjackets.fandom.com/wiki/Shauna_Sadecki)
 
