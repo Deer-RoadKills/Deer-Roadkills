@@ -13,7 +13,7 @@
  - Misty 
 - they / them ,, chapstick lesbian - intersex
 - cool fact; i look almost exactly like misty quigley
-- scrolldown for truth about shauna and the gay community
+- I LOVE SHAUNA SHIPMAN
 - id survive in the wilderness cus id drink shaunas breastmilk #HELLOYELLOWJACKETSFANS
 - Shaunas D1 breastmilk drinker~~ ok sorry.
 - usually offtab ,, ships int freely (dni illegal ships)
@@ -41,7 +41,8 @@
 
 <div align="center">
 
-<img width="336" height="279" alt="download (12)" src="https://github.com/user-attachments/assets/c77eaec5-7ede-4845-844a-9cc9a214cec2" />
+<img width="336" height="279" alt="download (12)" src="https://github.com/user-attachments/assets/c77eaec5-7ede-4845-844a-9cc9a214cec2" /> <img width="336" height="279" alt="shauna shipman" src="https://github.com/user-attachments/assets/0abda2ac-4586-4772-9f1a-8a6a6a45a5dc" />
+
 
 </div>
 
