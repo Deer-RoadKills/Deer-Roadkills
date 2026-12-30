@@ -10,7 +10,7 @@
  [ponytowns shauna shipman.](https://github.com/pt-everypony) ,, [ponytowns mistynat pair with pounce^_^](https://github.com/pt-everypony)
 
  ![](https://img.shields.io/static/v1?label=ANTLERQUEEN&message=3&color=red)
- - Misty 
+ - Misty / Samantha
 - they / them ,, chapstick lesbian - intersex
 - cool fact; i look almost exactly like misty quigley
 - I LOVE SHAUNA SHIPMAN!! PROUD SOPHIE NELISSE AUTOGRAPH, SHAUNA SHIPMAN FUNKO, AND SHAUNA SHIPMAN CARDBOARD CUTOUT OWNER !!!!
