@@ -30,7 +30,7 @@
 
 <div align="center">
  
-[Strawpage](https://milliesaxee.straw.page) - [Rentry](https://rentry.co/milliesaxe) 
+[Strawpage](https://milliesaxe.straw.page) - [Rentry](https://rentry.co/milliesaxe) 
 
 </div>
 
